@@ -1,6 +1,4 @@
-﻿# Zarek Launcher pour Windows
-Télécharge **setup-launcher.exe** dans la dernière release et ouvre le raccourci **Zarek Launcher** sur le Bureau. La version initiale est la 0.0.1.
+﻿# Zarek Launcher 0.0.1
+Télécharge **launcher-setup.exe** dans les releases pour installer le raccourci du Bureau. **launcher.exe** ouvre directement le launcher.
 
-Choisis un profil local ou saisis son nom, puis clique sur **JOUER**. Chaque profil conserve ses mondes et ses réglages dans son propre dossier. Le client 0.0.2 ouvre ensuite son écran de lancement.
-
-Le launcher vérifie sa version à l’ouverture et celle du client avant chaque lancement. Si GitHub est indisponible, tu peux ouvrir un client déjà installé.
+Choisis un profil puis clique sur **JOUER**. Le launcher vérifie la dernière release du client et installe les fichiers manquants avant de lancer le jeu. Les profils et les versions téléchargées sont conservés dans le dossier local TimePrime de ton compte Windows. En mode hors ligne, un client déjà disponible peut démarrer.
